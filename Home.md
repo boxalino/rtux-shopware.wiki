@@ -4,8 +4,8 @@ The Boxalino Real Time User Experience (RTUX) Shopware repository will consist o
 
 Before continuing, make sure that:
 
-** a narrative API endpoint has been provided for the Boxalino account
-** the Boxalino account has an active data index (be it development or production)
-** the working setup is using the appropriate configurations (dev/test flags, API key, account name, etc)
+1. a narrative API endpoint has been provided for the Boxalino account
+2. the Boxalino account has an active data index (be it development or production)
+3. the working setup is using the appropriate configurations (dev/test flags, API key, account name, etc)
 
 For the technical reference of the API, please check the [rtux-api-php wiki](https://github.com/boxalino/rtux-api-php/wiki)
