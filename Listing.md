@@ -49,3 +49,5 @@ Due to the declared **bx-X accessor** values on the Boxalino Layout Blocks, the 
 The [AccessorHandlerInterface](https://github.com/boxalino/rtux-shopware/blob/master/src/Resources/config/services/api/accessor.xml#L7) has access to the [declared accessors](https://github.com/boxalino/rtux-api-php/blob/master/src/Resources/config/accessor.xml).
 
 For example, the [pagination property](https://github.com/boxalino/rtux-api-php/blob/master/src/Resources/config/accessor.xml#L36) matches the bx-pagination Layout Block accessor; based on this, the property is accessed in the Layout Block template directly [`block.pagination`](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/views/storefront/narrative/component/pagination.html.twig#L9) 
+
+Similar integration is available for toolbar, sorting, product lists, etc.
