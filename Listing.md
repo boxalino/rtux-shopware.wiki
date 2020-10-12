@@ -44,4 +44,8 @@ All of the out-of-the-box Shopware6 elements can be found in the [Framework/Cont
 
 ### Accessor
 
-Due to the declared **bx-* accessor** values on the Boxalino Layout Blocks, the content returned by the API will be loaded into accessor models, 
+Due to the declared **bx-X accessor** values on the Boxalino Layout Blocks, the content returned by the API will be loaded into accessor models and available as **properties on the block**.
+
+The [AccessorHandlerInterface](https://github.com/boxalino/rtux-shopware/blob/master/src/Resources/config/services/api/accessor.xml#L7) has access to the [declared accessors](https://github.com/boxalino/rtux-api-php/blob/master/src/Resources/config/accessor.xml).
+
+For example, the [pagination property](https://github.com/boxalino/rtux-api-php/blob/master/src/Resources/config/accessor.xml#L36) matches the bx-pagination Layout Block accessor; based on this, the property is accessed in the Layout Block template directly [`block.pagination`](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/views/storefront/narrative/component/pagination.html.twig#L9) 
