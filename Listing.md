@@ -42,5 +42,6 @@ All of the out-of-the-box Shopware6 elements can be found in the [Framework/Cont
 4. [ApiFacetModel](https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Content/Listing/ApiFacetModel.php) is a model to be used for the "model" property on the Layout Block for bx-facets; with it - [the facets can be accessed in the template](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/views/storefront/narrative/component/listing/filter-panel.html.twig#L43)
 5. [ApiSortingModel](https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Content/Listing/ApiSortingModel.php) can be used as preference for the [**rtux-api-php interface dependency**](https://github.com/boxalino/rtux-integration-shopware/wiki/Sorting)
 
+### Accessor
 
-
+Due to the declared **bx-* accessor** values on the Boxalino Layout Blocks, the content returned by the API will be loaded into accessor models, 
