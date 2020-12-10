@@ -10,13 +10,16 @@ Check the bellow sample templates on how the HTML attributes can be rendered wit
 * [product listing](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/views/storefront/narrative/component/product/listing.html.twig#L19)
 * [product box](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/views/storefront/narrative/component/product/card/box.html.twig#L11)
 
-Pay attention to the [**requirements for the add-to-basket button**](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/8716641/JS+Tracker+API#addToBasket-element) The add-to-basket button template is part of the Shopware theme ('@Storefront/storefront/component/product/card/action.html.twig') and **must be updated**
-
 If your integration relies on the default theme files, please apply the markups.
 ex:
 1. Add to Basket context: '@Storefront/storefront/component/product/card/action.html.twig'
 2. Product Slider
 3. Product listing 
+
+### add to basket
+Extra attention must be dedicated to the [**requirements for the add-to-basket button**](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/8716641/JS+Tracker+API#addToBasket-element) 
+
+The add-to-basket button template is part of the Shopware theme ('@Storefront/storefront/component/product/card/action.html.twig') and **must be updated**
 
 
 ## Integration
