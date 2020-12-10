@@ -34,5 +34,6 @@ For more information or extended use-cases, please consult the [JS Tracker API d
 
 ## Testing the integration
 The responsibility for testing the tracker integration belongs to the integrator.
+
 Follow the provided official documentation for clear steps:
 https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/295141377/JS+Tracker+Check-List
