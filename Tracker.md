@@ -31,6 +31,9 @@ When the tracker is enabled, compile the theme (if needed)/clear cache.
 ## Technical references
 For more information or extended use-cases, please consult the [JS Tracker API documentation](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/8716641/JS+Tracker+API)
 
+For more insights into how Boxalino tracks data, please read the official documentation:
+https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/331644929/How+Boxalino+tracks+structured+data+automatically
+
 
 ## Testing the integration
 The responsibility for testing the tracker integration belongs to the integrator.
