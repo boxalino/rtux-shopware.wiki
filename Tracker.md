@@ -5,7 +5,19 @@ The API narrative tracker is able to follow user-activity, to closely track what
 ## Template requirements
 In order to receive the relevant tracking information, the proper [markups **must** be used in the templates](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/8716641/JS+Tracker+API#Narrative-HTML-markup-requirements).
 
+Check the bellow sample templates on how the HTML attributes can be rendered with the use of bx-attributes (elements part of the API response) or with other sequences:
+
+* [product listing](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/views/storefront/narrative/component/product/listing.html.twig#L19)
+* [product box](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/views/storefront/narrative/component/product/card/box.html.twig#L11)
+
+Pay attention to the [**requirements for the add-to-basket button**](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/8716641/JS+Tracker+API#addToBasket-element) The add-to-basket button template is part of the Shopware theme ('@Storefront/storefront/component/product/card/action.html.twig') and **must be updated**
+
 If your integration relies on the default theme files, please apply the markups.
+ex:
+1. Add to Basket context: '@Storefront/storefront/component/product/card/action.html.twig'
+2. Product Slider
+3. Product listing 
+
 
 ## Integration
 
@@ -18,3 +30,9 @@ When the tracker is enabled, compile the theme (if needed)/clear cache.
 
 ## Technical references
 For more information or extended use-cases, please consult the [JS Tracker API documentation](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/8716641/JS+Tracker+API)
+
+
+## Testing the integration
+The responsibility for testing the tracker integration belongs to the integrator.
+Follow the provided official documentation for clear steps:
+https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/295141377/JS+Tracker+Check-List
