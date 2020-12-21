@@ -2,8 +2,8 @@ The following requirements have to be met for a RealTimeUserExperience project:
 
 1. Shopware 6.3
    * There are no restrictions towards the Shopware6 version/patch in use, as long as the rest of the composer dependencies are met
-   * * Up to tag *2.4.0* - the Shopware 6.3.2.X can be used;
-   * * For newer Shopware6 versions - the Sorting strategy will be different (Shopware6 framework change)
+     * Up to tag *2.4.0* - the Shopware 6.3.2.X can be used;
+     * For newer Shopware6 versions - the Sorting strategy will be different (Shopware6 framework change)
    * The Boxalino codebase does not alter or update any of the Shopware6 components;
    * There are minor template changes between different Shopware6 versions; these are managed by the integration team in the integration layer.
 
