@@ -15,10 +15,14 @@ In the Shopware6 admin, the configurations are in the Settings >> System >> Plug
 #### REST API
 * The **REST API URL** must be **https://*domain*.bx-cloud.com/narrative/*account*/api/1** where *domain* is main/r-st/ch depending on your instance context (production or staging); *account* is the account name for the channel.
 * When **Test mode** is enabled, the JSON request will have the parameters `"test":true` set; in this mode - the JSON request is logged and the tracker debug mode is activated.
+> When the tracker debug mode is activated, the tracked elements can be viewed in real-time. On the project, all tracked elements will have a stripped border as the tracking events are being sent. Use this to validate that your tracking is properly integrated.
+
 * The **JS API Server Key** is available in [IA API credentials view](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/713785345/API+Credentials); Use the API key for the **PUBLIC_NARRATIVE role**. This is the API key that will allow your setup to make the [Autocomplete JS requests](https://github.com/boxalino/rtux-integration-shopware/wiki/Autocomplete-(JS))
 
 #### Tracker 
 Enabling the tracker will send JS tracking requests for the configured [events](https://github.com/boxalino/rtux-shopware/tree/master/src/Resources/app/storefront/src/rtux-api-tracker/events) with the use of the [RtuxApiTrackerPlugin](https://github.com/boxalino/rtux-shopware/blob/master/src/Resources/app/storefront/src/main.js#L7)
+
+> The tracker must be enabled. Within the Boxalino services, the tracked events are a main source for reports, a/b testing, real-time personalizations.
 
 
 ## Prerequisites
