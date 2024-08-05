@@ -24,6 +24,11 @@ Enabling the tracker will send JS tracking requests for the configured [events](
 
 > The tracker must be enabled. Within the Boxalino services, the tracked events are a main source for reports, a/b testing, real-time personalizations.
 
+#### RTI 
+Enabling the RTI will allow to have custom real-time injections in your project.
+
+> Activation of RTI requires for the tracking to be enabled as well.
+
 
 ## Prerequisites
 Please make sure the required setup [initilization steps](https://github.com/boxalino/rtux-integration-shopware/wiki#before-you-startt) have been done.
