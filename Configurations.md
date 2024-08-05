@@ -26,6 +26,7 @@ Enabling the tracker will send JS tracking requests for the configured [events](
 
 #### RTI 
 Enabling the RTI will allow to have custom real-time injections in your project.
+Check confluence for more details https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/926023683/RTI+Real-Time+Injections
 
 > Activation of RTI requires for the tracking to be enabled as well.
 
